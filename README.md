@@ -2,7 +2,7 @@
 
 If you use an Amazon Echo as a Bluetooth speaker for a Linux machine, you may have seen this:
 
-- Pairing works, audio plays, Alexa says "Connected to <your PC>".
+- Pairing works, audio plays, Alexa says "Connected to (your PC's name)".
 - About five minutes later the audio stops.
 - After that the Echo refuses the PC. `bluetoothctl connect` fails, btmon shows
   `Connection Rejected due to Unacceptable BD_ADDR (0x0f)`, and the PC is gone from
@@ -123,7 +123,7 @@ None of these changed anything; the PC was deleted at the end of the window ever
 | Exposing a PBAP server and a MAP server like a phone | deleted (the Echo never connected to them) |
 | PC discoverable during the whole window | deleted |
 | Pairing without disconnecting afterwards | deleted |
-| "Alexa, connect <PC name>" after pairing | deleted |
+| "Alexa, connect (PC name)" after pairing | deleted |
 
 Then I borrowed an Android phone (Galaxy A23), turned on its HCI snoop log, paired it with
 the same Echo and compared its capture with the PC's. The classic pairing was the same:
